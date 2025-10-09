@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "app_bluetooth",
+    "slug": "app_bluetooth",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.BLUETOOTH",
+        "android.permission.BLUETOOTH_ADMIN",
+        "android.permission.BLUETOOTH_CONNECT"
+      ],
+      "package": "com.gaban03.app_bluetooth"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "react-native-ble-plx",
+        {
+          "isBackgroundEnabled": true,
+          "modes": [
+            "peripheral",
+            "central"
+          ],
+          "bluetoothAlwaysPermission": "Permitir que $(PRIDUCT_NAME acesse o Bluetooth",
+          "bluetoothPeripheralPermission": "Permitir que $(PRIDUCT_NAME) se conecte!"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "583a567f-2674-4a97-8f95-418d030167fe"
+      }
+    }
+  }
+}
